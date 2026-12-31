@@ -51,6 +51,18 @@
 
   .room { margin-top:30px; background:#17181d; border:1px solid var(--line); border-radius:20px; overflow:hidden; }
   .room-head { background:#0f1014; color:var(--orange); font-weight:700; font-size:17px; padding:18px 22px; border-bottom:1px solid var(--line); }
+  .room-head .inp { max-width:420px; }
+  .cell { display:flex; align-items:flex-start; gap:8px; }
+  .cell-v { min-width:0; overflow-wrap:anywhere; }
+  .room-head .cell { align-items:center; }
+  .pen { flex:none; width:26px; height:26px; margin-top:-4px; display:inline-flex; align-items:center; justify-content:center; background:transparent; border:1px solid transparent; border-radius:7px; color:var(--muted); padding:0; }
+  .pen:hover, .pen:focus-visible { color:var(--orange); border-color:var(--orange); background:rgba(232,84,30,.08); outline:none; }
+  td.pic .pen, .room-head .pen { margin-top:0; }
+  .cell-on { display:flex; align-items:flex-start; gap:6px; }
+  .cell-on .inp { flex:1; min-width:0; }
+  .cell-ok { flex:none; width:30px; height:30px; margin-top:4px; background:var(--green); color:#fff; border:0; border-radius:8px; font-size:14px; font-weight:700; }
+  td.qty .cell-on { flex-direction:column; }
+  td.qty .cell-on .inp { flex:none; padding:10px 8px; }
   table { width:100%; border-collapse:collapse; table-layout:fixed; }
   thead { display:table-header-group; }
   th { text-align:left; color:var(--muted); font-size:12px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; padding:15px 18px; border-bottom:1px solid var(--line); }
@@ -170,13 +182,13 @@
 
   <div class="sync no-print"><span id="dbinfo"></span><button class="linkbtn" id="syncBtn">Sync now</button></div>
 </div>
-<div class="no-print" style="text-align:center;color:#4b5060;font-size:11px;margin:10px 0 22px">Build 2026-11-04.2</div>
+<div class="no-print" style="text-align:center;color:#4b5060;font-size:11px;margin:10px 0 22px">Build 2026-12-31.3</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<script src="settings.js?v=20261104b"></script>
-<script src="extractor.js?v=20261104b"></script>
-<script src="sheet.js?v=20261104b"></script>
-<script src="pdf.js?v=20261104b"></script>
-<script src="app.js?v=20261104b"></script>
+<script src="settings.js?v=20261231c"></script>
+<script src="extractor.js?v=20261231c"></script>
+<script src="sheet.js?v=20261231c"></script>
+<script src="pdf.js?v=20261231c"></script>
+<script src="app.js?v=20261231c"></script>
 </body>
 </html>
